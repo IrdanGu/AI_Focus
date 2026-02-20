@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Focus</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <h1>AI Focus</h1>
+        <div class="actions">
+          <button id="startBtn">Start Tracking</button>
+          <button id="stopBtn" class="secondary">Stop</button>
+        </div>
+      </header>
+
+      <section class="cards">
+        <article class="card">
+          <p>Focus score</p>
+          <h2 id="score">0</h2>
+        </article>
+        <article class="card">
+          <p>Switches today</p>
+          <h2 id="switches">0</h2>
+        </article>
+        <article class="card">
+          <p>Distraction bursts</p>
+          <h2 id="bursts">0</h2>
+        </article>
+        <article class="card">
+          <p>Active minutes</p>
+          <h2 id="minutes">0</h2>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h3>Timeline (5-min buckets)</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Time (UTC)</th>
+              <th>Switches</th>
+              <th>Bursts</th>
+            </tr>
+          </thead>
+          <tbody id="timelineTable"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h3>App Breakdown</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Process</th>
+              <th>Switches</th>
+              <th>Percent</th>
+            </tr>
+          </thead>
+          <tbody id="appTable"></tbody>
+        </table>
+      </section>
+
+      <p id="status" class="status">Status: loading...</p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
